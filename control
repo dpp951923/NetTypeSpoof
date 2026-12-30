@@ -1,0 +1,9 @@
+Package: com.nettypespoof.nettypespoof
+Name: NetTypeSpoof
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Spoof wired/ethernet (and VPN other) network interface as Wi-Fi for X only.
+Maintainer: NetTypeSpoof
+Author: NetTypeSpoof
+Section: Tweaks
+Depends: mobilesubstrate
