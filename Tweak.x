@@ -93,7 +93,7 @@ static BOOL nt_hooked_uses_interface_type(nw_path_t path, nw_interface_type_t ty
 }
 
 static nw_interface_type_t nt_hooked_interface_get_type(nw_interface_t iface) {
-    if (orig_nw_interface_get_type == NULL) return nw_interface_type_invalid;
+    if (orig_nw_interface_get_type == NULL) return (nw_interface_type_t)0;
     nw_interface_type_t t = orig_nw_interface_get_type(iface);
     if (g_hookActive && nt_isFakeable(t)) return kNTWifi;
     return t;
