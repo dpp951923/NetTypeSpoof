@@ -16,6 +16,7 @@ TWEAK_NAME := NetTypeSpoof
 NetTypeSpoof_FILES := Tweak.x
 NetTypeSpoof_CFLAGS := -fobjc-arc
 NetTypeSpoof_FRAMEWORKS := Foundation Network
+NetTypeSpoof_LIBRARIES := substrate
 # 打印命中日志：加 -DNTS_LOG=1
 # NetTypeSpoof_CFLAGS += -DNTS_LOG=1
 
